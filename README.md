@@ -69,7 +69,13 @@ Practical notes:
 
 ## 第二步：安裝插件 / Step 2: Install the extension
 
-適用 Chrome / Edge（Manifest V3）：
+**推薦：從 Chrome 線上應用程式商店安裝**（自動更新，免開發人員模式）：https://chromewebstore.google.com/detail/emdjjhmaneblbcigeocijiocoelhddjp
+安裝後打開 muse.ai 聊天頁面，點頁面右下角的「啟用自動朗讀」按鈕即可（Chrome 規定有聲自動播放前必須先有一次使用者點擊）。
+
+**Recommended: install from the Chrome Web Store** (auto-updates, no developer mode): https://chromewebstore.google.com/detail/emdjjhmaneblbcigeocijiocoelhddjp
+After installing, open a muse.ai chat page and click the "啟用自動朗讀 / Enable autoplay" button at the bottom-right (Chrome requires one user click before audible autoplay).
+
+以下為手動安裝方式（適用 Chrome / Edge，Manifest V3），供想自行檢視或修改程式碼的人使用：
 
 1. 下載本倉庫：點頁面右上 **Code → Download ZIP**，解壓縮到一個固定資料夾（插件會從那裡載入，之後不要刪掉或移動它）。
 2. 產生圖示檔（倉庫以純文字保存圖示，需執行一次）：在解壓縮的資料夾裡執行 `python3 tools/make-icons.py`。沒有 Python 的話，可跳過這步並把 `manifest.json` 裡的 `icons` 與 `default_icon` 欄位刪掉，插件仍可運作，只是圖示變成預設圖案。
